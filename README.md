@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Shahab Ul Hassan 👋
 
-<!--
-**shahab6879/shahab6879** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer & AI Automation Specialist focused on building practical SaaS products, CRM workflows, and backend systems.
 
-Here are some ideas to get you started:
+- 🚀 **Currently Building:** **TavEvent** — CRM and inquiry-to-tour automation software with interactive 3D floor planning for independent wedding venues.
+- 💼 **Day-to-Day:** Business Development & Backend Engineering at **Tavren** (`tavren.io`), working with US and international clients.
+- 🎓 **Education:** B.S. Computer Science at National University of Modern Languages (NUML).
+- 🛠️ **Core Stack:** Node.js, Python, GoHighLevel (GHL) Automation, Google Apps Script, REST APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔗 Connect With Me
+- **LinkedIn:** [linkedin.com/in/shahab-ul-hassan](https://www.linkedin.com/in/shahab-ul-hassan/)
+- **Agency:** [tavren.io](https://tavren.io)
