@@ -2,10 +2,10 @@
 
 Backend Developer & AI Automation Specialist focused on building practical SaaS products, CRM workflows, and backend systems.
 
-- 🚀 **Currently Building:** **TavEvent** — CRM and inquiry-to-tour automation software with interactive 3D floor planning for independent wedding venues.
-- 💼 **Day-to-Day:** Business Development & Backend Engineering at **Tavren** (`tavren.io`), working with US and international clients.
-- 🎓 **Education:** B.S. Computer Science at National University of Modern Languages (NUML).
-- 🛠️ **Core Stack:** Node.js, Python, GoHighLevel (GHL) Automation, Google Apps Script, REST APIs.
+-  **Currently Building:** **TavEvent** — CRM and inquiry-to-tour automation software with interactive 3D floor planning for independent wedding venues.
+-  **Day-to-Day:** Business Development & Backend Engineering at **Tavren** (`tavren.io`), working with US and international clients.
+- **Education:** B.S. Computer Science at National University of Modern Languages (NUML).
+- **Core Stack:** Node.js, Python, GoHighLevel (GHL) Automation, Google Apps Script, REST APIs.
 
 ---
 
